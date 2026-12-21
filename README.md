@@ -1,15 +1,16 @@
 # Handwritten Text Recognition Using Deep Learning (OCR MLOps Project)
 
-> **About this fork**
-> This is my copy of a team project. It was started by Kazem Zhour and Claudia Wisniewski during the Data Scientist programme at Université Paris 1 Panthéon-Sorbonne (Continuing Education), and I joined the team for its MLOps phase. The original repository is [claudiawis/OCR_Handwritting_MLOps](https://github.com/claudiawis/OCR_Handwritting_MLOps), mirrored from DagsHub. My contributions:
-> - unit tests for the data ingestion and model training scripts (`tests/test_data`, `tests/test_models`);
-> - updates to the DVC pipeline and its lock file;
+>> **About this fork**
+> This is my copy of a team project. It was started by KazemZh and claudiawis during the Data Scientist programme at Université Paris 1 Panthéon-Sorbonne (Continuing Education), and I joined the team for its MLOps phase. The original repository is [claudiawis/OCR_Handwritting_MLOps](https://github.com/claudiawis/OCR_Handwritting_MLOps), mirrored from DagsHub. My contributions:
+> - unit tests for the data preparation and model training scripts (`tests/test_data`, `tests/test_models`), using `unittest`;
+> - data preparation for the CNN: cleaning the transcriptions, encoding the labels with `LabelEncoder` and reshaping the data to add a channel dimension;
+> - updates to the DVC pipeline and its lock file, and moving the model callbacks file from Git to DVC tracking;
 > - restoring the MLflow tracking script;
-> - repository housekeeping: `.gitignore` rules and removing cached and model files from version control.
+> - repository housekeeping: `.gitignore` rules and removing cached files from version control.
 >
 > [See my commits](https://github.com/edsanzd/OCR_Handwritting_MLOps/commits/main?author=edsanzd)
 > 
-> > On DagsHub: [unit tests pull request](https://dagshub.com/KazemZh/OCR_Handwritting_MLOps/pulls/1)
+> > On DagsHub (account required): [unit tests pull request](https://dagshub.com/KazemZh/OCR_Handwritting_MLOps/pulls/1)
 > > 
 > > [my MLflow branch](https://dagshub.com/KazemZh/OCR_Handwritting_MLOps/commits/Ed-MLF)
 > 
