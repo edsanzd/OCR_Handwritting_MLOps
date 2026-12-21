@@ -1,5 +1,14 @@
 # Handwritten Text Recognition Using Deep Learning (OCR MLOps Project)
 
+> **About this fork**
+> This is my copy of a team project. It was started by Kazem Zhour and Claudia Wisniewski during the Data Scientist programme at Université Paris 1 Panthéon-Sorbonne (Continuing Education), and I joined the team for its MLOps phase. The original repository is [claudiawis/OCR_Handwritting_MLOps](https://github.com/claudiawis/OCR_Handwritting_MLOps), mirrored from DagsHub. My contributions:
+> - unit tests for the data ingestion and model training scripts (`tests/test_data`, `tests/test_models`);
+> - updates to the DVC pipeline and its lock file;
+> - restoring the MLflow tracking script;
+> - repository housekeeping: `.gitignore` rules and removing cached and model files from version control.
+>
+> [See my commits](https://github.com/edsanzd/OCR_Handwritting_MLOps/commits/main?author=edsanzd)
+> 
 > **Note:** This is a general overview of the project. For technical details and commands to reproduce the work, please refer to the [Technical Guide](TECHNICAL_GUIDE.md).
 
 ## Introduction
