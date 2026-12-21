@@ -8,6 +8,8 @@
 > - repository housekeeping: `.gitignore` rules and removing cached and model files from version control.
 >
 > [See my commits](https://github.com/edsanzd/OCR_Handwritting_MLOps/commits/main?author=edsanzd)
+> > On DagsHub: [unit tests pull request](https://dagshub.com/KazemZh/OCR_Handwritting_MLOps/pulls/1)
+> > [my MLflow branch](https://dagshub.com/KazemZh/OCR_Handwritting_MLOps/commits/Ed-MLF)
 > 
 > **Note:** This is a general overview of the project. For technical details and commands to reproduce the work, please refer to the [Technical Guide](TECHNICAL_GUIDE.md).
 
